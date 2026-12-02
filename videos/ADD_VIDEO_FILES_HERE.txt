@@ -1,0 +1,23 @@
+FINAL VIDEO FILE CHECKLIST — place all 10 MP4 files in this folder.
+
+INFECTION MODEL 1
+infection_model1_case_a.mp4
+infection_model1_case_b.mp4
+infection_model1_case_c.mp4
+
+INFECTION MODEL 2
+infection_model2_case_a.mp4
+infection_model2_case_b.mp4
+
+INFECTION MODEL 3
+infection_model_3.mp4
+
+KERATOCONUS
+keratoconus_video_1.mp4
+keratoconus_video_2.mp4
+keratoconus_video_3.mp4
+
+KERATOPLASTY OUTCOME PREDICTION MODEL
+kpop_workflow.mp4
+
+The app expects these exact filenames. If you use different names, update config.js accordingly.
